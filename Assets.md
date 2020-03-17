@@ -12,9 +12,8 @@ Battleships:
 
 Sounds:
 * In-game music
-* 
 * Sounds for Hit and Miss
 * Explosion
 * Shooting
-* Start of Game music
+* Start of Game sound
 * Win and Lose sounds
