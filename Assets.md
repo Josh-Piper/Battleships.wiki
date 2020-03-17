@@ -1,13 +1,20 @@
+Images:
+* Background image
+* Red markers for Hits
+* White markers for Misses
 
-Battleships Types (Images)
+Battleships:
 * Destroyer
 * Submarine
 * Cruiser
 * Battleship
 * Carrier
 
-Sounds
+Sounds:
+* In-game music
+* 
+* Sounds for Hit and Miss
 * Explosion
 * Shooting
-* Ding for start of game
-* Ding for winning and ding for Loosing
+* Start of Game music
+* Win and Lose sounds
