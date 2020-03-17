@@ -28,5 +28,5 @@
 
 
 # Overview of the Gameplay
-![](Images/SplashScreen.png)
+
 ![](./Images/SplashScreen.png)
