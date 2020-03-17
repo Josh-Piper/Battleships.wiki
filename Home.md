@@ -30,3 +30,4 @@
 # Overview of the Gameplay
 
 ![](./Images/SplashScreen.png)
+![](./Images/In-Game.png)
