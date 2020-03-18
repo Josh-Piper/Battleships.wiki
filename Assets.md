@@ -5,7 +5,7 @@
 
 ## Ships
 - ### Aircraft Carrier (5 squares)
-![](./Images/Aircraft%Carrier.png)
+![](./Images/Aircraft%20Carrier.png)
 
 - ### Battleship (4 squares)
 ![](./Images/Battleship.png)
