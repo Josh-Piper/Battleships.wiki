@@ -17,7 +17,7 @@
 ![](./Images/Submarine.png)
 
 - ### Patrol Boat (2 sqaures)
-![](./Images/Patrol%Boat.png)
+![](./Images/Patrol%Boar.png)
 
 ## Sounds:
 * In-game music
