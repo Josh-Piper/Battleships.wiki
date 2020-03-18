@@ -5,19 +5,19 @@
 
 ## Ships
 - ### Aircraft Carrier (5 squares)
-![](https://github.com/PandaPlaysAll/Battleships/blob/master/Ships/Aircraft%20Carrier.png)
+![](./Images/Aircraft Carrier.png)
 
 - ### Battleship (4 squares)
-![](https://github.com/PandaPlaysAll/Battleships/blob/master/Ships/Battleship.PNG)
+![](./Images/Battleship.png)
 
 - ### Destroyer (3 squares)
-![](https://github.com/PandaPlaysAll/Battleships/blob/master/Ships/Destroyer.png)
+![](./Images/Destroyer.png)
 
 - ### Submarine (3 squares)
-![](https://github.com/PandaPlaysAll/Battleships/blob/master/Ships/Submarine.png)
+![](./Images/Submarine.png)
 
 - ### Patrol Boat (2 sqaures)
-![](https://github.com/PandaPlaysAll/Battleships/blob/master/Ships/Patrol%20Boar.png)
+![](./Images/Patrol Boat.png)
 
 ## Sounds:
 * In-game music
