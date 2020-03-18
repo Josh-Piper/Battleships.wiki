@@ -4,9 +4,9 @@ Images:
 * White markers for Misses
 
 Battleships:
+* Patrol Boat
 * Destroyer
-* Submarine
-* Cruiser
+*Submarine
 * Battleship
 * Carrier
 
