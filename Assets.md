@@ -5,7 +5,7 @@
 
 ## Ships
 - ### Aircraft Carrier (5 squares)
-![](./Images/Aircraft Carrier.png)
+![](./Images/Aircraft%Carrier.png)
 
 - ### Battleship (4 squares)
 ![](./Images/Battleship.png)
@@ -17,7 +17,7 @@
 ![](./Images/Submarine.png)
 
 - ### Patrol Boat (2 sqaures)
-![](./Images/Patrol Boat.png)
+![](./Images/Patrol%Boat.png)
 
 ## Sounds:
 * In-game music
