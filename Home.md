@@ -1,6 +1,4 @@
-# Battleships Wiki
-
-## Team and Title Details
+# Team and Title Details
 ### TEAM 5 LAB: Fri 2:30pm
 <table>
 <tr>
