@@ -27,7 +27,7 @@
 </table>
 
 
-# Overview of the Gameplay
+# Overview of the Game
 
 The battleships game is a mobile application created for younger audiences to play the classic battleships game. The first iteration intends for a PLAYER v. AI scenario. 
 The visual style will display a cartoon theme with retro-like sounds to give the retro game-like vibe. a contemporary vibe by using better graphics.  The picture below displays the initial splash screen, giving an 'undertale.
