@@ -10,3 +10,4 @@ https://sourceforge.net/projects/sharpdevelop/
 
 # FILE CONVERSION / CODE SNIPPET
 https://www.dotnetspider.com/convert/Csharp-To-Vb.aspx
+https://converter.telerik.com/
