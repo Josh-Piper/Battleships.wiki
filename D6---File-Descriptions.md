@@ -19,17 +19,16 @@ Defining what happens if a shot hits, misses etc.
 
 # Ending Game Controller
 Drawing the end of game screens,
-printing for winner/loser
+printing for winner/loser. 
 
 
 # Game Controller
-Defining types of characters,
-battleships game, human and AI. Rendering all the Sound effects for the game, for hit, misses, sinking of ship etc.
+Controls the overall game, recognizing what mode the game is currently in and displaying what is needed for that game state. ie. listening for a grid change and adapting appropriately. 
 
 
 # Game Logic
 Defines the main of the application
-Basic Swingame loop.
+Basic Swingame loop. At the end of game will close everything and free all allocated resources. 
 
 # Game Resources
 Defining all images and fonts that the game will be using.
@@ -40,19 +39,18 @@ etc
 
 
 # Game State
-Creating an Enum for the different states of the game
+Creating an Enum for the different states of the game. Controls what views will be displayed for that game state.
 
 # High Score Controller
 Controlling the score and rendering which score goes on top etc
-High score controller
+High score controller. Loading scores from a text file and drawing to the screen.
 
 # Menu Controller
-Defining what the menu looks like.
-The different buttons you can click.
+Handles interactions within the game menu. How game menu and settings interact etc. Multiple methods can be pulled from menu, ie leave game, surrender or return. 
 
 
 # Utility Functions
-Defining all constants and colours. All global variables that will be used. As well as defining the grid and UI of the actual game. How animations will occur etc. 
+Defining all constants and colours. All global variables that will be used. As well as defining the grid and UI of the actual game. How animations will occur etc. Determines if mouse is in Grid etc. Drawing the UI, messages and backgrounds.
 
 
 # Models Folder
