@@ -91,3 +91,58 @@ Defining the tiles in the Game and to return booleans if grid has been shot.
 Defining its row and column values to identify the grid.
 ## TileView
 Enumation with the following: Sea, Miss, Ship and Hit
+
+
+# Resources in ./Resources
+## Images
+* deploy.jpg
+* deploy_button_hl.png
+* deploy_dir_button_horiz
+* deploy_dir_button_vert
+* deploy_play_button
+* deploy_randomize_button
+* discover
+* explosion
+* fdFile
+* fdFolder
+* FileDialog_Background
+* FileDialog_Active
+* FileDialog_Inactive
+* FileDialog_Scroll
+* loader_empty
+* FileDialog_ScrollSmall
+* loader_full
+* main_page
+* ship_deploy_horiz_1
+* ship_deploy_horiz_2
+* ship_deploy_horiz_3
+* ship_deploy_horiz_4
+* ship_deploy_horiz_5
+* ship_deploy_vert_1
+* ship_deploy_vert_2
+* ship_deploy_vert_3
+* ship_deploy_vert_4
+* ship_deploy_vert_5
+* splash
+* SplashBack
+* Swinburne
+* SwinGameAni
+
+## Sounds
+* error
+* hit
+* horrordrone
+* lose
+* sink
+* SwinGameStart
+* watershot
+* winner
+
+## Fonts
+* arial
+* cour
+* ffaccess
+* maven_pro_regular
+
+
+
