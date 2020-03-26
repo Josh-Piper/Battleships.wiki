@@ -1,14 +1,14 @@
-# PROJECT CONVERSIONS
-https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.CodeConverter
-Visual Studio Extention. Converting C# to VB.NET and vice versa.
-for the original Open Source files...
-https://github.com/icsharpcode/CodeConverter
+# Details
+This is a summary of the research done on converting a project from VB to C#.  
 
-Sharp Develop - 
-https://sourceforge.net/projects/sharpdevelop/
+# Tools
+ - https://converter.telerik.com/
+ - https://www.carlosag.net/tools/codetranslator/
+ - https://codeconverter.icsharpcode.net/
+ - https://www.developerfusion.com/tools/convert/vb-to-csharp/
+ - https://www.developerfusion.com/tools/convert/csharp-to-vb/
+ - https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.CodeConverter
+ - https://www.codemag.com/Article/1805101/Prepare-Visual-Basic-for-Conversion-to-C
+ - https://www.tangiblesoftwaresolutions.com/product_details/vb-to-csharp-converter.html
+ - https://vbconversions.com/
 
-
-# FILE CONVERSION / CODE SNIPPET
-https://www.dotnetspider.com/convert/Csharp-To-Vb.aspx
-https://converter.telerik.com/
-https://www.developerfusion.com/tools/convert/vb-to-csharp/
