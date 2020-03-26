@@ -53,3 +53,41 @@ The different buttons you can click.
 
 # Utility Functions
 Defining all constants and colours. All global variables that will be used. As well as defining the grid and UI of the actual game. How animations will occur etc. 
+
+
+# Models Folder
+## AIHardPlayer
+AI mechanics for the Hard player
+## AIMediumPlayer
+AI mechanics for the Medium player. Generating coordinates and targetting location based on an algorithm.
+## AI Option
+Enum with the following: Easy, Medium and Hard.
+## AI Player
+Controlling the AI.Inheriting from Player
+## AttackResult
+Class controlling Attacks.
+## BattleShipsGame
+AddDeployedPlayer, CompleteDeployment, Shoot, AttackCompleted, AttackCompletedHandler
+## Direction
+Enum with the following: LeftRight UpDown
+## ISeaGrid
+Interface for the standard Grid
+## Player
+Defining the players activity, amount of shots, hits, misses, ships, enemy grid, and the game.
+## ResultOfAttack
+Enum with the following: Hit, Miss, Destroyed, ShotAlready, GameOver.
+## SeaGrid 
+Defining Sea Grid, allowing to HitTile() for this grid. 
+Allowing Ships to allow move
+## SeaGridAdapter
+Creates SeaGridAdapter with the sea grid. The game handler. Changing from the sea grid view instead of ship tile. 
+## Ship
+Defining the ship model. Including its current location, size of ship, hits taken etc.
+Methods include Deployed, IsDeployed, IsDestroyed, Hit, Remove
+## ShipName
+Enum with the following: None,Tug,Submarine, Destroyer, Battleship, AircraftCarrier
+## Tile
+Defining the tiles in the Game and to return booleans if grid has been shot. 
+Defining its row and column values to identify the grid.
+## TileView
+Enumation with the following: Sea, Miss, Ship and Hit
