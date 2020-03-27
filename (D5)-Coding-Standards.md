@@ -1,5 +1,9 @@
 Below are the C# coding standards that are suitable for this project. These were chosen so all members would find it easier to understand the code.
 
+Code Conventions include: 
+- Modifiers are assigned appropriately
+- No public variables, use properties instead
+
 Naming Conventions including:
 - camelCasing for method arguments and local variables
 - PascalCasing for class and method names as well as for abbreviations 3 or more characters
@@ -19,5 +23,8 @@ Commenting Conventions including:
 - Avoid formatted blocks of asterisks when commenting
 - Insert a space after (//)
 - Comments should begin with a capital letter
+- Use good comments, explaining why the CODE is there
+- Avoid code explaining what the code does.
+
 
 Coding Conventions from [C# Coding Conventions (C# Programming Guide)](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions#security) and [C# Coding Standards and Naming Conventions](https://www.dofactory.com/reference/csharp-coding-standards)
