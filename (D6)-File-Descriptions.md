@@ -216,10 +216,14 @@ Enumation with the following: Sea, Miss, Ship and Hit
 * splash.txt - Loads all fonts and SwinGameAni
 
 
-Unused/Unneeded files
+# Unused/Unneeded files
 out.out.log
 /bin -> Empty
-
+Swinburne -> Not needed for fuunctionality, probs there for copyright
+TitleView enum could be within Title
+ShipName enum could be within Ship
+ISeaGrid could be merged into SeaGrid
+AIOption could be merged into GameController
 
 
 
