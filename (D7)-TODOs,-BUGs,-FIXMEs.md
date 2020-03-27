@@ -6,7 +6,7 @@ This document is structured as follows:
     - details
 <br>
 
-# TODO
+# ToDo
 - ## DeploymentController.vb
   - ### DrawDeployment
     - In this function, there are multiple lines of code that has been commented out. It is obvious that this method is unfinished.
@@ -21,6 +21,21 @@ This document is structured as follows:
   - ### AddShip
     - Clean up source code formatting issues
 
-- ## Merge Unnessary Enum classes
+- ## Model.MenuController.vb
+  - ### DrawMainMenu
+    - Add text for Main Menu
+  - ### DrawGameMenu
+    - Add text for Game Menu
+  - ### DrawSettings
+    - Add text for Settings
+  - ### DrawButtons
+    - Show a rectangle for Buttons
 
+- ## Other
+  - Merge Unnessary Enum classes
 
+# Bugs
+NOTE: This cannot be completed yet as the Visual Basic codebase does not work. Once the codebase has been converted to C# then we will find the bugs in the code.
+
+# FixMe
+NOTE: This cannot be completed yet as the Visual Basic codebase does not work. Once the codebase has been converted to C# then we will find the things that need to be fixed in the code.
