@@ -9,7 +9,9 @@ This document is structured as follows:
 # ToDo
 - ## DeploymentController.vb
   - ### DrawDeployment
-    - In this function, there are multiple lines of code that has been commented out. It is obvious that this method is unfinished.
+    - Add text for the move direction (left/right or up/down)
+    - Add a rectangle for each ship if selected or not
+    - Show rectangle and text if the human player is ready to be deployed
 
 - ## GameResources.vb
   - ### ShowMessage
@@ -37,5 +39,5 @@ This document is structured as follows:
 # Bugs
 NOTE: This cannot be completed yet as the Visual Basic codebase does not work. Once the codebase has been converted to C# then we will find the bugs in the code.
 
-# FixMe
+# FixMEs
 NOTE: This cannot be completed yet as the Visual Basic codebase does not work. Once the codebase has been converted to C# then we will find the things that need to be fixed in the code.
