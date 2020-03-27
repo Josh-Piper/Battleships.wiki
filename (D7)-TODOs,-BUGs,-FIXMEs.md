@@ -21,4 +21,6 @@ This document is structured as follows:
   - ### AddShip
     - Clean up source code formatting issues
 
+- ## Merge Unnessary Enum classes
+
 
