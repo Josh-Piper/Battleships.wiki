@@ -1,1 +1,3 @@
-.
+# Details
+The current state of the documentation for the Visual Basic code base is to a fair degree. Every file has at least some documentation that clearly explains the purpose of either modules or functions.  
+However, not all of the functions have explanations and it appears that there is no standard throughout the project. All of the existing documentation only loosely follows some sort of standard.
