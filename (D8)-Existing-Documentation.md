@@ -5,9 +5,9 @@ The existing documentation within the Visual Basic codebase is to a fair degree.
 
 There is a standard that is followed by the existing documentation which is:
 ```vb
-<summary>
-Explantation...
-</summary>
+' <summary>
+' Explantation...
+' </summary>
 Sub Method
     ...
 End Sub
