@@ -1,13 +1,16 @@
 # Deployment Controller
-Defining deployment of Ships,
-including the integers the Ships are. Top, Left, Height and Width.
-Setting what the controller looks like for the shapes. Handling the users input
+Defining deployment of Ships and checks when deployment is finished.
 This includes the code for what happens when a specific button is clicked on that deployment controller for what will happen.
 ie. 
 Escape => Game Menu
 UP/DOWN => Change direction
 R => Randomize Deployment
 Left Click => Place ship
+## Methods include
+* HandleDeploymentInput()
+* DoDeployClick()
+* DrawDeployment()
+* GetShipMouseIsOver()
 
 
 # Discovery Controller
@@ -15,26 +18,60 @@ Attacking game mechanics,
 Attacking location where mouse is clicked,
 draws the game during the attack phase. 
 Defining what happens if a shot hits, misses etc. 
+## Methods include
+* HandleDiscoveryInput()
+* DoAttack()
+* DrawDiscovery()
 
 
 # Ending Game Controller
 Drawing the end of game screens,
 printing for winner/loser. 
-
+## Methods include
+* DrawEndGame()
+* HandleEndOfGameInput()
 
 # Game Controller
 Controls the overall game, recognizing what mode the game is currently in and displaying what is needed for that game state. ie. listening for a grid change and adapting appropriately. 
+## Methods include
+* StartGame()
+* EndGame()
+* AttackCompleted()
+* EndDeployment ()
+* Attack()
+* HandleUserInput()
+* DrawScreen()
+* EndCurrentState()
+* SetDifficulty()
 
 
 # Game Logic
 Defines the main of the application
 Basic Swingame loop. At the end of game will close everything and free all allocated resources. 
+## Methods include
+* Main()
 
 # Game Resources
 Defining all images and fonts that the game will be using.
 Adding delays for the different types of screens that will be loading etc.
 Intros/Loading Screen/Ending Screen
 etc
+## Methods include
+* LoadFonts()
+* LoadImages
+* LoadSounds()
+* LoadMusic()
+* LoadResources()
+* ShowLoadingScreen()
+* ShowMessage()
+* EndLoadingScreen()
+* NewFont()
+* NewImage()
+* NewTransperentColorImage()
+* NewSound
+* NewMusic()
+
+
 
 
 
@@ -44,14 +81,41 @@ Creating an Enum for the different states of the game. Controls what views will 
 # High Score Controller
 Controlling the score and rendering which score goes on top etc
 High score controller. Loading scores from a text file and drawing to the screen.
+## Methods include
+* LoadScores()
+* SaveScores()
+* DrawHighScores()
+* ReadHighScores()
+* HandleHighScoreInput()
 
 # Menu Controller
 Handles interactions within the game menu. How game menu and settings interact etc. Multiple methods can be pulled from menu, ie leave game, surrender or return. 
+## Methods include
+* HandleGameMenuInput()
+* HandleMenuInput()
+* DrawMainMenu()
+* DrawGameMenu()
+* DrawButtons()
+* IsMouseOverButton()
+* DrawSettings()
+* PerformMainMenuAction()
+* PerformSetupMenuAction
+* PerformGameMenuAction()
 
 
 # Utility Functions
 Defining all constants and colours. All global variables that will be used. As well as defining the grid and UI of the actual game. How animations will occur etc. Determines if mouse is in Grid etc. Drawing the UI, messages and backgrounds.
-
+## Methods include
+* IsMouseInRectangle()
+* DrawField()
+* DrawSmallField()
+* DrawCustomField()
+* DrawBackground()
+* DrawMessage()
+* AddAnimation()
+* UpdatingAnimation()
+* AddExplosion()
+* DrawAnimationSequence()
 
 # Models Folder
 ## AIHardPlayer
@@ -141,6 +205,21 @@ Enumation with the following: Sea, Miss, Ship and Hit
 * cour
 * ffaccess
 * maven_pro_regular
+
+
+# Animations
+* splash.txt
+* startup.txt
+
+# Bundles
+* FileDialog
+* splash.txt - Loads all fonts and SwinGameAni
+
+
+Unused/Unneeded files
+out.out.log
+/bin -> Empty
+
 
 
 
