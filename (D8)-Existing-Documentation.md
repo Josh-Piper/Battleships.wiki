@@ -4,10 +4,13 @@ The existing documentation within the Visual Basic codebase is to a fair degree.
 - Only some functions have an explanation
 
 There is a standard that is followed by the existing documentation which is:
-```
+```vb
 <summary>
 Explantation...
 </summary>
+Sub Method
+    ...
+End Sub
 ```
 
 but this only appears on some modules, some functions, and some Enum members.  
