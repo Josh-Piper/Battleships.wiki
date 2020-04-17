@@ -48,7 +48,10 @@ NOTE: This cannot be completed yet as the Visual Basic codebase does not work. O
   - Fix top buttons when playing (buttons do not work, right arrow, top arrow, replay and play button)
   - Fix AI issue when playing, text unreadable at button
   - Fix issue with placing ships
-
+  - Fix text and images overlapping
+  - Fix background music
+  - Fixing difficulty selection
+ 
 ## Redundant Appearances
 
 What is the difference between CS_Codebase -> Resources &
