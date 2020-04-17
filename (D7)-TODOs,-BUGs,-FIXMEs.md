@@ -42,7 +42,12 @@ NOTE: This cannot be completed yet as the Visual Basic codebase does not work. O
 
 # FixMEs
 NOTE: This cannot be completed yet as the Visual Basic codebase does not work. Once the codebase has been converted to C# then we will find the things that need to be fixed in the code.
-  - Scores button causes the game to crash. line 64 - HighScoreController. no highscores.txt? in resources?
+  - Commenting within the code needs to maintain consistency and standards
+  - Coding standards, camelCase or PascalCase needs to be universal
+  - Surrender and Quit buttons
+  - Fix top buttons when playing (buttons do not work, right arrow, top arrow, replay and play button)
+  - Fix AI issue when playing, text unreadable at button
+  - Fix issue with placing ships
 
 ## Redundant Appearances
 
@@ -52,3 +57,4 @@ CS_Codebase -> Bin -> Debug -> Resources
 
 this is doubling up resources
 * when clicking button to place ship, does not place as intended. Places in weird positions
+
