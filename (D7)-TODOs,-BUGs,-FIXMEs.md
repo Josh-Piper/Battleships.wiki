@@ -12,10 +12,11 @@ This document is structured as follows:
     - Add text for the move direction (left/right or up/down)
     - Add a rectangle for each ship if selected or not
     - Show rectangle and text if the human player is ready to be deployed
-
+    - Protected memory issue, line 284
 - ## GameResources.vb
   - ### ShowMessage
     - There are two lines of code commented out, indicating this function could be unfinished.
+
 
 - ## Model.SeaGrid.vb
   - ### New
