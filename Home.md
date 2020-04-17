@@ -21,6 +21,11 @@
 <td>102...0</td>
 <td>Lead</td>
 </tr>
+<tr>
+<td>Glaiza.C</td>
+<td>101...4</td>
+<td>Team Member</td>
+</tr>
 
 </table>
 
