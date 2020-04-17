@@ -42,3 +42,13 @@ NOTE: This cannot be completed yet as the Visual Basic codebase does not work. O
 
 # FixMEs
 NOTE: This cannot be completed yet as the Visual Basic codebase does not work. Once the codebase has been converted to C# then we will find the things that need to be fixed in the code.
+  - Scores button causes the game to crash. line 64 - HighScoreController. no highscores.txt? in resources?
+
+## Redundant Appearances
+
+What is the difference between CS_Codebase -> Resources &
+CS_Codebase -> Bin -> Debug -> Resources
+
+
+this is doubling up resources
+* when clicking button to place ship, does not place as intended. Places in weird positions
