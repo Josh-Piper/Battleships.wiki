@@ -6,6 +6,9 @@ This page provides a list of extensions ideas and new features that could potent
 - Make the application a website so other people can play against each other.
 - Make the application PvP (offline)
 - Add networking for online PvP
+- Add multiple language options
+- Add leaderboard to show rankings online
+- Implement Matchmaking system
 
 ## Multiple Rounds
 * Allow the player to choose between 3, 5 and 7 rounds of the game.
