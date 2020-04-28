@@ -42,15 +42,15 @@ NOTE: This cannot be completed yet as the Visual Basic codebase does not work. O
 
 # FixMEs
 NOTE: This cannot be completed yet as the Visual Basic codebase does not work. Once the codebase has been converted to C# then we will find the things that need to be fixed in the code.
-  - Commenting within the code needs to maintain consistency and standards
-  - Coding standards, camelCase or PascalCase needs to be universal
-  - Surrender and Quit buttons
-  - Fix top buttons when playing (buttons do not work, right arrow, top arrow, replay and play button)
+  - Commenting within the code needs to maintain consistency and standards **_(fixed)_**
+  - Coding standards, camelCase or PascalCase needs to be universal **_(fixed)_**
+  - Surrender and Quit buttons **_(fixed)_**
+  - Fix top buttons when playing (buttons do not work, right arrow, top arrow, replay and play button) **_(fixed)_**
   - Fix AI issue when playing, text unreadable at button
-  - Fix issue with placing ships
-  - Fix text and images overlapping
-  - Fix background music
-  - Fixing difficulty selection
+  - Fix issue with placing ships **_(fixed)_**
+  - Fix text and images overlapping **_(fixed)_**
+  - Fix background music **_(fixed)_**
+  - Fixing difficulty selection **_(fixed)_**
  
 ## Redundant Appearances
 
