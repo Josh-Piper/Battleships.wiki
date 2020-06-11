@@ -40,17 +40,21 @@ This document is structured as follows:
 # Bugs
 NOTE: This cannot be completed yet as the Visual Basic codebase does not work. Once the codebase has been converted to C# then we will find the bugs in the code.
 
-# FixMEs
+# FixMes
 NOTE: This cannot be completed yet as the Visual Basic codebase does not work. Once the codebase has been converted to C# then we will find the things that need to be fixed in the code.
   - Commenting within the code needs to maintain consistency and standards **_(fixed)_**
   - Coding standards, camelCase or PascalCase needs to be universal **_(fixed)_**
-  - Surrender and Quit buttons **_(fixed)_**
-  - Fix top buttons when playing (buttons do not work, right arrow, top arrow, replay and play button) **_(fixed)_**
+  - Fix Surrender and Quit buttons **_(fixed)_**
+  - Fix top buttons when playing (buttons that do not work; right arrow, top arrow, replay and play button) **_(fixed)_**
   - Fix AI issue when playing, text unreadable at button
   - Fix issue with placing ships **_(fixed)_**
   - Fix text and images overlapping **_(fixed)_**
   - Fix background music **_(fixed)_**
-  - Fixing difficulty selection **_(fixed)_**
+  - Fix difficulty selection **_(fixed)_**
+  - Fix 'Play' button compiling issue **_(fixed)_**
+  - Fix dysfunctional load bar **_(fixed)_**
+  - Fix issue with Audio.FreeSoundEffect() crashing the game **_(fixed)_**
+  - Draw main screen at start menu **_(fixed)_**
  
 ## Redundant Appearances
 
@@ -58,6 +62,6 @@ What is the difference between CS_Codebase -> Resources &
 CS_Codebase -> Bin -> Debug -> Resources
 
 
-this is doubling up resources
-* when clicking button to place ship, does not place as intended. Places in weird positions
+This is doubling up resources:
+* When clicking button to place ship, does not place as intended; places the selected ship in weird positions.
 
